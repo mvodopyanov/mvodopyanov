@@ -2,13 +2,19 @@
 
 **Ищу начальную позицию в команде автоматизации.** Моя специализация — заявки, документы и учёт. Работаю в дополнительном профессиональном образовании, с 2023 года руковожу отделом продаж. Знаю, как проходит путь от первого вопроса клиента до оформления обучения и оплаты.
 
+## Видеодемонстрации
+
+[Заявка завода · 32 с](https://github.com/mvodopyanov/mvodopyanov/raw/refs/heads/main/catalog.mp4)  ·  [Сверка документов · 28 с](https://github.com/mvodopyanov/mvodopyanov/raw/refs/heads/main/review.mp4)  ·  [Учёт оплат · 29 с](https://github.com/mvodopyanov/mvodopyanov/raw/refs/heads/main/crm.mp4)
+
+MP4 с подписями, без звука. Каталог и CRM показаны на кадрах демоверсий. Проверка документов — учебная реконструкция. Все данные в примерах вымышлены.
+
 ## Три задачи из моей работы
 
-### 1. Как из каталога Excel получить готовую заявку
+### 1. Как кадровик завода оформляет заявку на две программы
 
 Коллеги пользуются [каталогом обучения](https://github.com/mvodopyanov/konstruktor-kp-demo), а я отправляю его клиентам. Я подобрал исходную таблицу и образец формы, предложил корзину для нескольких программ и проверял, как данные слушателей попадают в Word. При проверке заметил ошибку со склонением ФИО.
 
-[Посмотреть пример заявки](https://github.com/mvodopyanov/konstruktor-kp-demo/blob/main/example.png) · [Скачать Word](https://github.com/mvodopyanov/konstruktor-kp-demo/raw/refs/heads/main/example.docx)
+[Заявка по охране труда](https://github.com/mvodopyanov/konstruktor-kp-demo/blob/main/factory.png) · [Второй пример заявки](https://github.com/mvodopyanov/konstruktor-kp-demo/blob/main/example.png) · [Скачать Word](https://github.com/mvodopyanov/konstruktor-kp-demo/raw/refs/heads/main/example.docx)
 
 ### 2. Как проверить документ, который подготовил ИИ
 
